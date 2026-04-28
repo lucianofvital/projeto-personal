@@ -1,0 +1,45 @@
+/* ==========================================
+   ANIMAÇÕES CUSTOMIZADAS
+   ========================================== */
+
+/* Animação do Brilho (Shine) passando dentro do botão CTA */
+@keyframes shine-infinite {
+    0% { left: -100%; }
+    20% { left: 200%; }
+    100% { left: 200%; }
+}
+
+.animate-shine-infinite {
+    animation: shine-infinite 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Caso você adicione o carrossel de vídeos futuramente, essa classe esconde a barra de rolagem */
+.hide-scrollbar::-webkit-scrollbar { 
+    display: none; 
+}
+.hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* ==========================================
+   ANIMAÇÃO DO TICKER DIAGONAL (MARQUEE)
+   ========================================== */
+
+/* Animação infinita linear */
+@keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 20s linear infinite;
+}
+
+/* Efeito de texto vazado (borda branca e fundo transparente) */
+.stroke-text {
+    -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.9);
+    color: transparent;
+}
